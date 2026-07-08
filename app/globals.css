@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-display: "Fraunces", serif;
+  --font-body: "Inter", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+
+  --color-paper: 250 249 246;
+  --color-ink: 27 31 35;
+  --color-steel: 74 85 104;
+  --color-brass: 156 122 60;
+  --color-rule: 216 211 200;
+  --color-panel: 255 255 255;
+  --color-good: 47 111 78;
+  --color-warn: 184 132 46;
+  --color-bad: 178 58 52;
+}
+
+.dark {
+  --color-paper: 20 22 25;
+  --color-ink: 245 244 240;
+  --color-steel: 156 163 175;
+  --color-brass: 199 164 106;
+  --color-rule: 55 58 64;
+  --color-panel: 30 32 36;
+  --color-good: 74 168 122;
+  --color-warn: 214 158 74;
+  --color-bad: 224 100 92;
+}
+
+body {
+  background: rgb(var(--color-paper));
+  color: rgb(var(--color-ink));
+}
+
+::selection {
+  background: rgba(156, 122, 60, 0.25);
+}
+
+@media print {
+  html, body {
+    background: #fff !important;
+  }
+  @page {
+    size: A4;
+    margin: 0.6in;
+  }
+}
