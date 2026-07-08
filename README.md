@@ -19,6 +19,18 @@ A complete, generic resume-building web app — anyone can open it and build a r
 - **Dark / light mode** — via `next-themes`, respects system preference, toggle in the header.
 - **Responsive** — form and preview stack on mobile; usable down to a phone screen.
 
+## Live Preview
+Deployed at: https://ats-resume-generator-nine.vercel.app/
+
+<img width="780" height="500" alt="image" src="https://github.com/user-attachments/assets/6306a5d4-4725-48de-aed0-d2a4a8408995" />
+
+## ATS Checker
+<img width="666" height="301" alt="image" src="https://github.com/user-attachments/assets/5c7aa043-a27d-4654-9f11-663ba7af3e8d" />
+
+## 3 Styled Templates
+
+<img width="702" height="722" alt="image" src="https://github.com/user-attachments/assets/f58114a0-c127-4ffc-9333-58245a02a8f4" />
+
 ## Getting started
 
 ```bash
